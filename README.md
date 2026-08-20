@@ -12,13 +12,18 @@
 
 ### About Me
 
-I am a **Software Engineer** at **HostGator** and **Founder & Lead Engineer** of **JP Tech Lab** ([jptechlab.com.br](https://jptechlab.com.br/)). My work is focused on building scalable architectures and distributed systems.
+I am a **Software Engineer at HostGator** with **11 years of experience in software engineering**.
 
-- Specialist in **PHP (Laravel)** and **Go**.
-- Technology-agnostic mindset, always choosing the best tool to solve the problem at hand.
-- Extensive experience with **AWS** (Lambda, SQS, S3, DynamoDB, Cognito, AppSync) and **Serverless Framework**.
-- Integration of **AI-Assisted Development** for efficient Frontend delivery with **React** and **Tailwind**.
-- Committed to Clean Code, SOLID principles, and Infrastructure as Code.
+My work is focused on **backend engineering, cloud infrastructure, APIs, distributed systems, and scalable architectures**.
+
+- Strong experience with **Go** and **PHP (Laravel)**.
+- Extensive experience with **AWS** (Lambda, SQS, S3, DynamoDB, Cognito, AppSync) and **Serverless architectures**.
+- Experience designing and building **APIs, microservices, event-driven systems, and asynchronous workflows**.
+- Technology-agnostic and pragmatic, choosing the right tools and architectural approaches based on the problem at hand.
+- Strong focus on **Clean Code, SOLID principles, Clean Architecture, and Infrastructure as Code**.
+- Experience with **AI-assisted software development** and modern development workflows.
+
+I enjoy solving complex engineering problems, simplifying systems, and building software that remains reliable, maintainable, and scalable as it grows.
 
 ---
 
